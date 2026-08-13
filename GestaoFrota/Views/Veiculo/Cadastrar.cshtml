@@ -1,0 +1,31 @@
+@model GestaoFrota.Models.Veiculo
+
+<h2>Cadastrar Novo Veículo</h2>
+
+<form asp-action="Cadastrar" method="post">
+    <div>
+        <label>Placa:</label>
+        <input asp-for="Placa" />
+    </div>
+    <div>
+        <label>Modelo:</label>
+        <input asp-for="Modelo" />
+    </div>
+    <div>
+        <label>Chassi:</label>
+        <input asp-for="Chassi" />
+    </div>
+    <div>
+        <label>Cor:</label>
+        <input asp-for="Cor" />
+    </div>
+    <div>
+        <label>Ano:</label>
+        <input asp-for="Ano" />
+    </div>
+    <div>
+        <label>Marca:</label>
+        <input asp-for="Marca" />
+    </div>
+    <button type="submit">Salvar Veículo</button>
+</form>
